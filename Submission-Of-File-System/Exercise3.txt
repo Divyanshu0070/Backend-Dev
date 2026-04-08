@@ -1,0 +1,9 @@
+Purpose of the ‘utf8’ encoding parameter
+'utf8' tells Node.js to interpret file data as text
+Without it → data is returned as a Buffer (binary data)
+
+Example:
+
+fs.readFile('file.txt', 'utf8', (err, data) => {
+  console.log(data); // readable text
+});

@@ -1,0 +1,9 @@
+ When should you use file streams instead of reading the entire file?
+
+Use file streams when:
+
+Working with large files
+Want to save memory
+Need to process data in chunks
+
+Example: Reading a 2GB file → streams prevent loading the whole file into memory.

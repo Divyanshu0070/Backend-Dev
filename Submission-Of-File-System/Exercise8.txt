@@ -1,0 +1,10 @@
+Difference between writeFile and appendFile
+Feature	writeFile()	appendFile()
+Behavior	Overwrites file	Adds data to existing file
+File exists	Replaces content	Keeps old content
+Use case	Writing fresh data	Logging / adding data
+
+Example:
+
+fs.writeFile('file.txt', 'Hello'); // overwrite
+fs.appendFile('file.txt', ' World'); // add

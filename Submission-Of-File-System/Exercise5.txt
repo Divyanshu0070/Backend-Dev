@@ -1,0 +1,16 @@
+How to safely delete a directory with all its contents
+
+Use:
+
+fs.rm('directoryName', {
+  recursive: true,
+  force: true
+}, (err) => {
+  if (err) throw err;
+  console.log('Deleted successfully');
+});
+
+Explanation:
+
+recursive: true → deletes all files/subfolders
+force: true → avoids errors if directory doesn’t exist

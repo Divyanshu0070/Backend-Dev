@@ -1,0 +1,13 @@
+Difference between synchronous and asynchronous file operations
+Synchronous operations
+Block the execution of the program until the task is completed
+Code runs line-by-line
+Example: fs.readFileSync()
+Asynchronous operations
+Non-blocking; program continues execution while file operation happens
+Uses callbacks, promises, or async/await
+Example: fs.readFile()
+
+Key Difference:
+Synchronous = blocking
+Asynchronous = non-blocking (preferred in real-world apps)

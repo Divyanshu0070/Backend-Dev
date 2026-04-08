@@ -1,0 +1,11 @@
+Why is error handling important in file operations?
+Prevents program crashes
+Handles missing files or permission issues
+Ensures robust and reliable applications
+Helps in debugging
+
+Example:
+
+if (err.code === 'ENOENT') {
+  console.log('File not found');
+}

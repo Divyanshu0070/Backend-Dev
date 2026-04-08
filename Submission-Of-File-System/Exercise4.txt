@@ -1,0 +1,6 @@
+Common error codes and their meanings
+ENOENT → File or directory does not exist
+EACCES → Permission denied
+EEXIST → File already exists
+EISDIR → Expected file but got directory
+ENOTDIR → Expected directory but got file
