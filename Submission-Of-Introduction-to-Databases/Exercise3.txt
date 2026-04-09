@@ -1,0 +1,13 @@
+Three scenarios where MongoDB is preferred
+
+MongoDB (NoSQL) is better when:
+
+1. Real-time applications
+Example: Chat apps, live dashboards
+Reason: High speed & flexible schema
+2. Content management systems
+Example: Blogs, news websites
+Reason: Different types of content structure
+3. Big data / IoT systems
+Example: Sensor data collection
+Reason: Handles large, unstructured data efficiently

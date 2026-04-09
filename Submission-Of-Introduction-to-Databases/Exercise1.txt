@@ -1,0 +1,24 @@
+Key differences between SQL and NoSQL databases (with examples)
+SQL Databases (Relational)
+Store data in tables (rows & columns)
+Have a fixed schema
+Follow ACID properties (high consistency)
+Use structured queries (SQL)
+
+ Examples: MySQL, PostgreSQL, Oracle
+
+NoSQL Databases (Non-Relational)
+Store data in flexible formats (JSON, key-value, etc.)
+Schema-less (dynamic structure)
+Follow BASE properties (eventual consistency)
+Designed for scalability
+
+ Examples: MongoDB, Cassandra, Redis
+
+Difference Summary
+Feature	SQL	NoSQL
+Structure	Tables	Documents / Key-Value
+Schema	Fixed	Flexible
+Consistency	Strong (ACID)	Eventual (BASE)
+Scaling	Vertical	Horizontal
+Example Use	Banking	Social media

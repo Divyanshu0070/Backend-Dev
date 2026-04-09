@@ -1,0 +1,16 @@
+CAP Theorem explanation
+
+The CAP Theorem states that a distributed system can guarantee only two out of three:
+
+C (Consistency) → Same data on all nodes
+A (Availability) → Always responds
+P (Partition Tolerance) → Works despite network failures
+
+ Why not all three?
+
+Network failures (partitions) are unavoidable
+During partition, system must choose:
+Consistency (CP) → may reject requests
+Availability (AP) → may return outdated data
+
+ Hence, all 3 cannot be guaranteed simultaneously.

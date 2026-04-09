@@ -1,0 +1,8 @@
+
+
+db.students.find({
+  gpa: { $gt: 3.5 },
+  courses: "CS101"
+});
+
+

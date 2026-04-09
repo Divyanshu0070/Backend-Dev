@@ -1,0 +1,16 @@
+Why MongoDB uses BSON instead of JSON
+
+MongoDB uses BSON (Binary JSON) because:
+
+1. More data types
+Supports Date, ObjectId, Binary, Decimal128
+JSON only supports basic types
+2. Better performance
+Binary format → faster parsing & querying
+3. Efficient storage
+BSON is smaller in size than JSON
+4. Native database features
+ObjectId for unique IDs
+Precise numeric storage (important for finance)
+
+ Conclusion: BSON is optimized for speed, storage, and database operations
